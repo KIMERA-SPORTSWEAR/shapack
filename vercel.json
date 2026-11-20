@@ -1,5 +1,8 @@
 {
-  "rewrites": [
-    { "source": "/(.*)", "destination": "/" }
+  "cleanUrls": false,
+  "redirects": [
+    { "source": "/contact", "destination": "/devis.html", "permanent": true },
+    { "source": "/produits", "destination": "/catalogue.html", "permanent": true },
+    { "source": "/realisations", "destination": "/realisations.html", "permanent": true }
   ]
 }
