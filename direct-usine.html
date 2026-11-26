@@ -11,7 +11,7 @@
 <meta property="og:url" content="https://shapack.be/direct-usine.html">
 <meta property="og:title" content="Direct Usine & FAQ · Zéro Intermédiaire · SHAPACK">
 <meta property="og:description" content="Tarifs directs usine, suivi dédié, délais de 3 à 5 semaines et réponses à toutes vos questions.">
-<meta property="og:image" content="https://shapack.be/images/opt/luxury_rigid_boxes.jpg">
+<meta property="og:image" content="https://shapack.be/images/opt/cat_boites_rigides.jpg?v=3">
 <meta property="og:site_name" content="SHAPACK">
 <meta property="og:locale" content="fr_BE">
 <script>
@@ -162,6 +162,7 @@
     .insta-float { right: 22px; bottom: 22px; width: auto; height: auto; padding: 10px 16px 10px 13px; }
   }
   .insta-float:hover { transform: translateY(-3px) scale(1.03); color: #fff; }
+  img, video { user-select: none; -webkit-user-select: none; -webkit-user-drag: none; -webkit-touch-callout: none; }
 </style>
 </head>
 
@@ -454,6 +455,10 @@ $('#mClose')?.addEventListener('click', closeM);
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeM(); });
 
 icons();
+
+/* Image copyright protection */
+document.addEventListener('contextmenu', e => { if (e.target.closest('img, video')) e.preventDefault(); });
+document.addEventListener('dragstart', e => { if (e.target.closest('img, video')) e.preventDefault(); });
 </script>
 </body>
 </html>

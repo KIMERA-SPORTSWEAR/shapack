@@ -11,7 +11,7 @@
 <meta property="og:url" content="https://shapack.be/structures.html">
 <meta property="og:title" content="Guide des Structures d'Emballage · SHAPACK">
 <meta property="og:description" content="Comparez nos 5 structures majeures : rigidité, pliage à plat, montage et usages recommandés.">
-<meta property="og:image" content="https://shapack.be/images/opt/luxury_rigid_boxes.jpg">
+<meta property="og:image" content="https://shapack.be/images/opt/cat_boites_rigides.jpg?v=3">
 <meta property="og:site_name" content="SHAPACK">
 <meta property="og:locale" content="fr_BE">
 <script>
@@ -184,6 +184,7 @@
     .insta-float { right: 22px; bottom: 22px; width: auto; height: auto; padding: 10px 16px 10px 13px; }
   }
   .insta-float:hover { transform: translateY(-3px) scale(1.03); color: #fff; }
+  img, video { user-select: none; -webkit-user-select: none; -webkit-user-drag: none; -webkit-touch-callout: none; }
 </style>
 </head>
 
@@ -399,7 +400,7 @@ const icons = () => window.lucide && lucide.createIcons();
 const STRUCTS = [
   {
  n: 'Boîte aimantée rigide',
- img: '/images/opt/luxury_rigid_boxes.jpg',
+ img: '/images/opt/cat_boites_rigides.jpg?v=3',
  gamme: 'Boîtes aimantées rigides',
  cx: 3,
  ouv: 'Rabat magnétique avec aimants invisibles, ouverture douce',
@@ -409,7 +410,7 @@ const STRUCTS = [
   },
   {
  n: 'Boîte carton rigide à cloche',
- img: '/images/opt/luxury_gift_packaging.jpg',
+ img: '/images/opt/boites_pliantes.jpg?v=3',
  gamme: 'Boîtes carton rigide cloche',
  cx: 3,
  ouv: 'Fond + couvercle indépendant, ouverture solennelle',
@@ -419,7 +420,7 @@ const STRUCTS = [
   },
   {
  n: 'Boîte cadeau carton souple',
- img: '/images/opt/luxury_gift_packaging.jpg',
+ img: '/images/opt/boites_patisserie.jpg?v=3',
  gamme: 'Boîtes carton souple pliantes',
  cx: 1,
  ouv: 'Fond automatique instantané, fermeture à rabat',
@@ -429,7 +430,7 @@ const STRUCTS = [
   },
   {
  n: 'Sac kraft poignées plates',
- img: '/images/opt/hero.jpg',
+ img: '/images/opt/cat_sacs_kraft.jpg?v=3',
  gamme: 'Sacs kraft poignées plates (Blanc / Brun)',
  cx: 1,
  ouv: 'Poignées plates renforcées, fond plat',
@@ -439,7 +440,7 @@ const STRUCTS = [
   },
   {
  n: 'Sac papier luxe ruban satin',
- img: '/images/opt/luxury_paper_bags.jpg',
+ img: '/images/opt/cat_sacs_luxe.jpg?v=3',
  gamme: 'Sacs papier de luxe cordons / ruban',
  cx: 3,
  ouv: 'Anses ruban satin doux, revers doublé carton fort',
@@ -491,6 +492,10 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') closeM(); })
 
 renderStruct(0);
 icons();
+
+/* Image copyright protection */
+document.addEventListener('contextmenu', e => { if (e.target.closest('img, video')) e.preventDefault(); });
+document.addEventListener('dragstart', e => { if (e.target.closest('img, video')) e.preventDefault(); });
 </script>
 </body>
 </html>

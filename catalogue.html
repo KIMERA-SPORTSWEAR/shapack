@@ -11,7 +11,7 @@
 <meta property="og:url" content="https://shapack.be/catalogue.html">
 <meta property="og:title" content="Catalogue Direct Usine · 23 Modèles · SHAPACK">
 <meta property="og:description" content="Boîtes aimantées rigides, sacs kraft et luxe, sacs réutilisables, expéditions et finitions sur mesure.">
-<meta property="og:image" content="https://shapack.be/images/opt/luxury_rigid_boxes.jpg">
+<meta property="og:image" content="https://shapack.be/images/opt/cat_boites_rigides.jpg?v=3">
 <meta property="og:site_name" content="SHAPACK">
 <meta property="og:locale" content="fr_BE">
 <script>
@@ -234,6 +234,7 @@
  box-shadow: 0 14px 32px rgba(220, 39, 67, .52);
  color: #fff;
   }
+  img, video { user-select: none; -webkit-user-select: none; -webkit-user-drag: none; -webkit-touch-callout: none; }
 </style>
 </head>
 
@@ -334,7 +335,7 @@
       <div class="absolute inset-0 pointer-events-none" style="background:radial-gradient(50% 60% at 85% 20%, rgba(14,165,233,0.22), transparent 70%);"></div>
 
       <div class="lg:col-span-6 relative group rounded-2xl overflow-hidden aspect-[4/3] bg-white shadow-xl">
-        <img decoding="async" src="/images/opt/luxury_rigid_boxes.jpg" alt="Boîte aimantée rigide sur mesure" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+        <img decoding="async" src="/images/opt/cat_boites_rigides.jpg?v=3" alt="Boîte aimantée rigide sur mesure" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
       </div>
 
       <div class="lg:col-span-6 relative space-y-4">
@@ -382,7 +383,7 @@
       <button id="fClose" type="button" aria-label="Fermer la fiche" class="w-9 h-9 rounded-full border border-ink/15 text-ink grid place-items-center hover:border-accent hover:text-accent transition"><i data-lucide="x" class="w-4 h-4"></i></button>
     </div>
     <div class="mt-5 aspect-[16/10] rounded-2xl overflow-hidden bg-paper border border-ink/10">
-      <img decoding="async" id="fImg" src="/images/opt/luxury_rigid_boxes.jpg" alt="Aperçu produit SHAPACK" class="w-full h-full object-cover">
+      <img decoding="async" id="fImg" src="/images/opt/cat_boites_rigides.jpg?v=3" alt="Aperçu produit SHAPACK" class="w-full h-full object-cover">
     </div>
     <h3 id="fTitle" class="font-serif text-2xl sm:text-3xl mt-5 text-ink leading-tight"></h3>
     <dl id="fSpecs" class="mt-5 divide-y divide-ink/10 text-sm text-ink/85"></dl>
@@ -463,7 +464,7 @@ const icons = () => window.lucide && lucide.createIcons();
 const FICHES = {
  luxe_aimantee: {
  t: 'Boîtes & Coffrets Aimantés Rigides',
- img: '/images/opt/luxury_rigid_boxes.jpg',
+ img: '/images/opt/cat_boites_rigides.jpg?v=3',
  gamme: 'Boîtes aimantées rigides',
  specs: {
       'Formats': '10x10x7 cm, 15x15x5 cm, 22x22x10 cm, 33x22x10 cm, 40x30x15 cm ou sur mesure',
@@ -476,7 +477,7 @@ const FICHES = {
   },
  boite_rigide_cloche: {
  t: 'Boîtes Carton Rigide à Couvercle (Cloche)',
- img: '/images/opt/luxury_gift_packaging.jpg',
+ img: '/images/opt/cat_boites_rigides.jpg?v=3',
  gamme: 'Boîtes carton rigide cloche',
  specs: {
       'Formats': 'Fond + couvercle indépendant, hauteur standard ou affleurant',
@@ -489,7 +490,7 @@ const FICHES = {
   },
  boite_souple: {
  t: 'Boîtes Cadeaux Carton Souple Pliantes',
- img: '/images/opt/luxury_gift_packaging.jpg',
+ img: '/images/opt/boites_patisserie.jpg?v=3',
  gamme: 'Boîtes carton souple pliantes',
  specs: {
       'Formats': 'Fond automatique ou semi-automatique à montage instantané',
@@ -502,7 +503,7 @@ const FICHES = {
   },
  boite_fourreau: {
  t: 'Boîtes Fourreau & Étuis Tiroir Coulissants',
- img: '/images/opt/luxury_rigid_boxes.jpg',
+ img: '/images/opt/boites_pliantes.jpg?v=3',
  gamme: 'Boîtes fourreau & tiroir',
  specs: {
       'Formats': 'Tiroir intérieur coulissant + fourreau extérieur rigide ou semi-rigide',
@@ -515,7 +516,7 @@ const FICHES = {
   },
  boite_bristol: {
  t: 'Boîtes Bristol Personnalisées (Carton Léger)',
- img: '/images/opt/hero.jpg',
+ img: '/images/opt/cat_expedition_kraft.jpg?v=3',
  gamme: 'Boîtes bristol personnalisées',
  specs: {
       'Matière': 'Carton bristol couché 1 face ou 2 faces 250g à 350g/m²',
@@ -528,7 +529,7 @@ const FICHES = {
   },
  boite_calendrier: {
  t: 'Boîtes Calendrier & Coffrets à Compartiments',
- img: '/images/opt/luxury_rigid_boxes.jpg',
+ img: '/images/opt/boites_compartiments.jpg?v=3',
  gamme: 'Boîtes calendrier',
  specs: {
       'Construction': 'Calendriers de l\'Avent, coffrets multi-cases à fenêtres ou tiroirs',
@@ -540,7 +541,7 @@ const FICHES = {
   },
  sac_kraft_plat: {
  t: 'Sacs Kraft Poignées Plates (Blanc & Brun)',
- img: '/images/opt/hero.jpg',
+ img: '/images/opt/sacs_kraft_eco.jpg?v=3',
  gamme: 'Sacs kraft poignées plates (Blanc / Brun)',
  specs: {
       'Coloris': 'Kraft brun naturel recyclé ou kraft blanc épuré',
@@ -553,7 +554,7 @@ const FICHES = {
   },
  sac_kraft_torsade: {
  t: 'Sacs Kraft Poignées Torsadées (Blanc & Brun)',
- img: '/images/opt/bakery.jpg',
+ img: '/images/opt/cat_sacs_kraft.jpg?v=3',
  gamme: 'Sacs kraft poignées torsadées (Blanc / Brun)',
  specs: {
       'Coloris': 'Kraft brun vergé ou lisse, ou kraft blanc lissé',
@@ -566,7 +567,7 @@ const FICHES = {
   },
  sac_papier_luxe: {
  t: 'Sacs Papier de Luxe avec Cordons ou Rubans',
- img: '/images/opt/luxury_paper_bags.jpg',
+ img: '/images/opt/cat_sacs_luxe.jpg?v=3',
  gamme: 'Sacs papier de luxe cordons / ruban',
  specs: {
       'Matière': 'Papier couché haut de gamme 170g à 250g ou papier d\'art teinté',
@@ -578,7 +579,7 @@ const FICHES = {
   },
  sac_coton_tote: {
  t: 'Sacs en Coton & Tote Bags Bio Personnalisés',
- img: '/images/opt/bakery.jpg',
+ img: '/images/opt/cat_sacs_kraft.jpg?v=3',
  gamme: 'Sacs en coton / Tote bags',
  specs: {
       'Matière': '100% coton naturel, écru ou teinté Pantone (coton bio GOTS disponible)',
@@ -590,7 +591,7 @@ const FICHES = {
   },
  sac_tnt: {
  t: 'Sacs en Tissu Non-Tissé (TNT Polypropylène)',
- img: '/images/opt/luxury_paper_bags.jpg',
+ img: '/images/opt/sacs_kraft_eco.jpg?v=3',
  gamme: 'Sacs en tissu non-tissé (TNT)',
  specs: {
       'Matière': 'Polypropylène non-tissé 100% recyclable 80g à 120g/m²',
@@ -602,7 +603,7 @@ const FICHES = {
   },
  sac_denim: {
  t: 'Sacs en Denim (Toile de Jean)',
- img: '/images/opt/luxury_paper_bags.jpg',
+ img: '/images/opt/cat_sacs_luxe.jpg?v=3',
  gamme: 'Sacs en denim (jean)',
  specs: {
       'Matière': 'Véritable toile denim coton bleu brut, délavé ou noir résistant',
@@ -614,7 +615,7 @@ const FICHES = {
   },
  sac_feutre: {
  t: 'Sacs en Feutre Épais (Felt Bags)',
- img: '/images/opt/luxury_gift_packaging.jpg',
+ img: '/images/opt/cat_sacs_luxe.jpg?v=3',
  gamme: 'Sacs en feutre épais',
  specs: {
       'Matière': 'Feutrine dense 3 à 5 mm en polyester recyclé rPET structuré',
@@ -626,7 +627,7 @@ const FICHES = {
   },
  sac_cabas_bouteille: {
  t: 'Sacs Cabas Réutilisables & Sacs Bouteilles',
- img: '/images/opt/bakery.jpg',
+ img: '/images/opt/cat_sacs_kraft.jpg?v=3',
  gamme: 'Sacs cabas réutilisables & bouteilles',
  specs: {
       'Configuration': 'Séparateurs intérieurs cousus pour 1, 2, 4 ou 6 bouteilles',
@@ -638,7 +639,7 @@ const FICHES = {
   },
  boite_postale: {
  t: 'Boîtes Postales d\'Expédition E-Commerce',
- img: '/images/opt/warehouse.jpg',
+ img: '/images/opt/cat_expedition_kraft.jpg?v=3',
  gamme: 'Boîtes postales e-commerce',
  specs: {
       'Formats': 'Formats normalisés e-commerce et boîtes aux lettres Bpost / DPD',
@@ -650,7 +651,7 @@ const FICHES = {
   },
  pochette_kraft_expedition: {
  t: 'Pochettes d\'Expédition en Kraft Armé',
- img: '/images/opt/warehouse.jpg',
+ img: '/images/opt/sacs_kraft_eco.jpg?v=3',
  gamme: 'Pochettes d\'expédition kraft',
  specs: {
       'Matière': 'Kraft armé renforcé ou kraft matelassé papier alvéolé recyclable',
@@ -662,7 +663,7 @@ const FICHES = {
   },
  adhesif_expedition: {
  t: 'Rubans Adhésifs & Bandes Gommées Imprimés',
- img: '/images/opt/warehouse.jpg',
+ img: '/images/opt/complements_stickers.jpg?v=3',
  gamme: 'Rubans adhésifs & bandes gommées',
  specs: {
       'Matière': 'Kraft brun ou blanc à colle végétale ou film PVC silencieux',
@@ -674,7 +675,7 @@ const FICHES = {
   },
  ruban_perso: {
  t: 'Rubans Personnalisés (Satin, Gros-grain, Coton)',
- img: '/images/opt/luxury_gift_packaging.jpg',
+ img: '/images/opt/complements_finitions.jpg?v=3',
  gamme: 'Rubans personnalisés (satin/coton)',
  specs: {
       'Matière': 'Satin double face brillant, gros-grain côtelé ou sergé de coton',
@@ -686,7 +687,7 @@ const FICHES = {
   },
  papier_soie: {
  t: 'Papier de Soie Personnalisé Imprimé',
- img: '/images/opt/luxury_paper_bags.jpg',
+ img: '/images/opt/cat_complements_papier.jpg?v=3',
  gamme: 'Papier de soie imprimé',
  specs: {
       'Matière': 'Papier de soie véritable 18g à 28g/m², biodégradable et recyclable',
@@ -698,7 +699,7 @@ const FICHES = {
   },
  stickers_rouleau: {
  t: 'Stickers & Étiquettes Adhésives en Rouleau',
- img: '/images/opt/luxury_gift_packaging.jpg',
+ img: '/images/opt/complements_stickers.jpg?v=3',
  gamme: 'Stickers & étiquettes adhésives',
  specs: {
       'Formats': 'Ronds, carrés, ovales ou découpe sur mesure selon votre logo',
@@ -710,7 +711,7 @@ const FICHES = {
   },
  tabliers_perso: {
  t: 'Tabliers Personnalisés (Service & Cuisine)',
- img: '/images/opt/fishbar_box.jpg',
+ img: '/images/opt/fishbar_box.jpg?v=3',
  gamme: 'Tabliers personnalisés (aprons)',
  specs: {
       'Modèles': 'Tablier à bavette classique ou tablier court bistrot / sommelier',
@@ -722,7 +723,7 @@ const FICHES = {
   },
  goodies_pub: {
  t: 'Goodies & Objets Publicitaires de Marque',
- img: '/images/opt/bakery.jpg',
+ img: '/images/opt/horeca_gobelets.jpg?v=3',
  gamme: 'Goodies & objets publicitaires',
  specs: {
       'Produits': 'Sous-bocks absorbants, carnets kraft, stylos recyclés, cabas événements',
@@ -733,7 +734,7 @@ const FICHES = {
   },
  calage_frisure: {
  t: 'Frisure de Calage Kraft & Inserts Mousse',
- img: '/images/opt/luxury_rigid_boxes.jpg',
+ img: '/images/opt/boites_compartiments.jpg?v=3',
  gamme: 'Frisure de calage & inserts',
  specs: {
       'Matière': 'Frisure kraft zigzag 100% recyclée et dépoussiérée',
@@ -747,37 +748,37 @@ const FICHES = {
 
 const PRODUCTS_CATALOGUE = [
   /* 1. Boîtes & Coffrets (6 modèles uniques) */
-  { id: 'luxe_aimantee', cat: 'boites', title: 'Boîtes & Coffrets Aimantés Rigides', badge: 'Fermeture aimantée', desc: 'Carton rigide 1200g à 1800g rembordé, fermeture magnétique invisible, livrée à plat.', img: '/images/opt/luxury_rigid_boxes.jpg', specsCount: '10x10 à 50x40 cm' },
-  { id: 'boite_rigide_cloche', cat: 'boites', title: 'Boîtes Carton Rigide à Cloche', badge: 'Couvercle séparé', desc: 'Fond et couvercle indépendant, structure rembordée grand luxe pour coffrets et mode.', img: '/images/opt/luxury_gift_packaging.jpg', specsCount: 'Sur mesure' },
-  { id: 'boite_souple', cat: 'boites', title: 'Boîtes Cadeaux Carton Souple Pliantes', badge: 'Montage instantané', desc: 'Carton graphique ou kraft 350g, fond automatique économique et propre.', img: '/images/opt/luxury_gift_packaging.jpg', specsCount: 'Pliable à plat' },
-  { id: 'boite_fourreau', cat: 'boites', title: 'Boîtes Fourreau & Étuis Tiroir', badge: 'Tiroir coulissant', desc: 'Étui coulissant avec ruban d\'extraction pour chocolats, joaillerie et cosmétiques.', img: '/images/opt/luxury_rigid_boxes.jpg', specsCount: 'Haute précision' },
-  { id: 'boite_bristol', cat: 'boites', title: 'Boîtes Bristol & Étuis Légers', badge: 'Carton bristol', desc: 'Cartonnette graphique 250g à 350g, impression offset fine, pliable à plat.', img: '/images/opt/hero.jpg', specsCount: 'Léger & économique' },
-  { id: 'boite_calendrier', cat: 'boites', title: 'Boîtes Calendrier (Avent & Compartiments)', badge: 'Multi-cases', desc: 'Coffret rigide luxe avec fenêtres prédécoupées ou tiroirs compartimentés.', img: '/images/opt/luxury_rigid_boxes.jpg', specsCount: 'Éditions limitées' },
+  { id: 'luxe_aimantee', cat: 'boites', title: 'Boîtes & Coffrets Aimantés Rigides', badge: 'Fermeture aimantée', desc: 'Carton rigide 1200g à 1800g rembordé, fermeture magnétique invisible, livrée à plat.', img: '/images/opt/cat_boites_rigides.jpg?v=3', specsCount: '10x10 à 50x40 cm' },
+  { id: 'boite_rigide_cloche', cat: 'boites', title: 'Boîtes Carton Rigide à Cloche', badge: 'Couvercle séparé', desc: 'Fond et couvercle indépendant, structure rembordée grand luxe pour coffrets et mode.', img: '/images/opt/cat_boites_rigides.jpg?v=3', specsCount: 'Sur mesure' },
+  { id: 'boite_souple', cat: 'boites', title: 'Boîtes Cadeaux Carton Souple Pliantes', badge: 'Montage instantané', desc: 'Carton graphique ou kraft 350g, fond automatique économique et propre.', img: '/images/opt/boites_patisserie.jpg?v=3', specsCount: 'Pliable à plat' },
+  { id: 'boite_fourreau', cat: 'boites', title: 'Boîtes Fourreau & Étuis Tiroir', badge: 'Tiroir coulissant', desc: 'Étui coulissant avec ruban d\'extraction pour chocolats, joaillerie et cosmétiques.', img: '/images/opt/boites_pliantes.jpg?v=3', specsCount: 'Haute précision' },
+  { id: 'boite_bristol', cat: 'boites', title: 'Boîtes Bristol & Étuis Légers', badge: 'Carton bristol', desc: 'Cartonnette graphique 250g à 350g, impression offset fine, pliable à plat.', img: '/images/opt/cat_expedition_kraft.jpg?v=3', specsCount: 'Léger & économique' },
+  { id: 'boite_calendrier', cat: 'boites', title: 'Boîtes Calendrier (Avent & Compartiments)', badge: 'Multi-cases', desc: 'Coffret rigide luxe avec fenêtres prédécoupées ou tiroirs compartimentés.', img: '/images/opt/boites_compartiments.jpg?v=3', specsCount: 'Éditions limitées' },
 
   /* 2. Sacs en Papier (3 modèles) */
-  { id: 'sac_kraft_plat', cat: 'papier', title: 'Sacs Kraft Poignées Plates', badge: 'Kraft Blanc & Brun', desc: 'Kraft brun naturel recyclé ou kraft blanc épuré, poignées plates renforcées.', img: '/images/opt/hero.jpg', specsCount: '10 formats' },
-  { id: 'sac_kraft_torsade', cat: 'papier', title: 'Sacs Kraft Poignées Torsadées', badge: 'Kraft Blanc & Brun', desc: 'Anses torsadées robustes en kraft brun naturel ou kraft blanc satiné.', img: '/images/opt/bakery.jpg', specsCount: 'Boutiques & retail' },
-  { id: 'sac_papier_luxe', cat: 'papier', title: 'Sacs Papier de Luxe Cordons / Rubans', badge: 'Haut de gamme', desc: 'Papier couché 200g, fond renforcé carton, cordons coton ou rubans satin.', img: '/images/opt/luxury_paper_bags.jpg', specsCount: 'Dorure & soft-touch' },
+  { id: 'sac_kraft_plat', cat: 'papier', title: 'Sacs Kraft Poignées Plates', badge: 'Kraft Blanc & Brun', desc: 'Kraft brun naturel recyclé ou kraft blanc épuré, poignées plates renforcées.', img: '/images/opt/sacs_kraft_eco.jpg?v=3', specsCount: '10 formats' },
+  { id: 'sac_kraft_torsade', cat: 'papier', title: 'Sacs Kraft Poignées Torsadées', badge: 'Kraft Blanc & Brun', desc: 'Anses torsadées robustes en kraft brun naturel ou kraft blanc satiné.', img: '/images/opt/cat_sacs_kraft.jpg?v=3', specsCount: 'Boutiques & retail' },
+  { id: 'sac_papier_luxe', cat: 'papier', title: 'Sacs Papier de Luxe Cordons / Rubans', badge: 'Haut de gamme', desc: 'Papier couché 200g, fond renforcé carton, cordons coton ou rubans satin.', img: '/images/opt/cat_sacs_luxe.jpg?v=3', specsCount: 'Dorure & soft-touch' },
 
   /* 3. Sacs Réutilisables (5 modèles) */
-  { id: 'sac_coton_tote', cat: 'reutilisable', title: 'Sacs en Coton & Tote Bags Bio', badge: 'Coton OEKO-TEX', desc: 'Toile coton 140g à canvas lourd 340g, réutilisable à l\'infini par vos clients.', img: '/images/opt/bakery.jpg', specsCount: 'Écologique' },
-  { id: 'sac_tnt', cat: 'reutilisable', title: 'Sacs en Tissu Non-Tissé (TNT)', badge: 'Recyclable', desc: 'Économique, résistant à l\'eau et aux déchirures pour salons et grands volumes.', img: '/images/opt/luxury_paper_bags.jpg', specsCount: 'Grand volume' },
-  { id: 'sac_denim', cat: 'reutilisable', title: 'Sacs en Denim / Toile de Jean', badge: 'Denim indigo', desc: 'Look urbain en toile de jean robuste avec broderie ou étiquette cuir.', img: '/images/opt/luxury_paper_bags.jpg', specsCount: 'Style urbain' },
-  { id: 'sac_feutre', cat: 'reutilisable', title: 'Sacs en Feutre Épais (Felt Bags)', badge: 'Feutrine 4 mm', desc: 'Feutre dense structuré qui tient debout seul, anses cuir ou feutre.', img: '/images/opt/luxury_gift_packaging.jpg', specsCount: 'Haute tenue' },
-  { id: 'sac_cabas_bouteille', cat: 'reutilisable', title: 'Cabas Réutilisables & Sacs Bouteilles', badge: '1 à 6 bouteilles', desc: 'Compartiments intérieurs cousus pour sécuriser bouteilles de vin ou bières.', img: '/images/opt/bakery.jpg', specsCount: 'Cavistes & épiceries' },
+  { id: 'sac_coton_tote', cat: 'reutilisable', title: 'Sacs en Coton & Tote Bags Bio', badge: 'Coton OEKO-TEX', desc: 'Toile coton 140g à canvas lourd 340g, réutilisable à l\'infini par vos clients.', img: '/images/opt/cat_sacs_kraft.jpg?v=3', specsCount: 'Écologique' },
+  { id: 'sac_tnt', cat: 'reutilisable', title: 'Sacs en Tissu Non-Tissé (TNT)', badge: 'Recyclable', desc: 'Économique, résistant à l\'eau et aux déchirures pour salons et grands volumes.', img: '/images/opt/sacs_kraft_eco.jpg?v=3', specsCount: 'Grand volume' },
+  { id: 'sac_denim', cat: 'reutilisable', title: 'Sacs en Denim / Toile de Jean', badge: 'Denim indigo', desc: 'Look urbain en toile de jean robuste avec broderie ou étiquette cuir.', img: '/images/opt/cat_sacs_luxe.jpg?v=3', specsCount: 'Style urbain' },
+  { id: 'sac_feutre', cat: 'reutilisable', title: 'Sacs en Feutre Épais (Felt Bags)', badge: 'Feutrine 4 mm', desc: 'Feutre dense structuré qui tient debout seul, anses cuir ou feutre.', img: '/images/opt/cat_sacs_luxe.jpg?v=3', specsCount: 'Haute tenue' },
+  { id: 'sac_cabas_bouteille', cat: 'reutilisable', title: 'Cabas Réutilisables & Sacs Bouteilles', badge: '1 à 6 bouteilles', desc: 'Compartiments intérieurs cousus pour sécuriser bouteilles de vin ou bières.', img: '/images/opt/cat_sacs_kraft.jpg?v=3', specsCount: 'Cavistes & épiceries' },
 
   /* 4. Expéditions & E-Commerce (3 modèles) */
-  { id: 'boite_postale', cat: 'expedition', title: 'Boîtes Postales d\'Expédition Sécurisées', badge: 'Normes Bpost / DPD', desc: 'Carton ondulé cannelure E ultra protecteur, impression extérieure et intérieure.', img: '/images/opt/warehouse.jpg', specsCount: 'Anti-écrasement' },
-  { id: 'pochette_kraft_expedition', cat: 'expedition', title: 'Pochettes d\'Expédition Kraft Armé', badge: 'Double adhésif', desc: 'Fermeture aller + retour client facile, résistante aux déchirures et recyclable.', img: '/images/opt/warehouse.jpg', specsCount: 'E-commerce textile' },
-  { id: 'adhesif_expedition', cat: 'expedition', title: 'Rubans Adhésifs & Bandes Gommées', badge: 'Anti-effraction', desc: 'Bande kraft gommée végétale ou PVC renforcé imprimée à votre logo.', img: '/images/opt/warehouse.jpg', specsCount: 'Scellage garanti' },
+  { id: 'boite_postale', cat: 'expedition', title: 'Boîtes Postales d\'Expédition Sécurisées', badge: 'Normes Bpost / DPD', desc: 'Carton ondulé cannelure E ultra protecteur, impression extérieure et intérieure.', img: '/images/opt/cat_expedition_kraft.jpg?v=3', specsCount: 'Anti-écrasement' },
+  { id: 'pochette_kraft_expedition', cat: 'expedition', title: 'Pochettes d\'Expédition Kraft Armé', badge: 'Double adhésif', desc: 'Fermeture aller + retour client facile, résistante aux déchirures et recyclable.', img: '/images/opt/sacs_kraft_eco.jpg?v=3', specsCount: 'E-commerce textile' },
+  { id: 'adhesif_expedition', cat: 'expedition', title: 'Rubans Adhésifs & Bandes Gommées', badge: 'Anti-effraction', desc: 'Bande kraft gommée végétale ou PVC renforcé imprimée à votre logo.', img: '/images/opt/complements_stickers.jpg?v=3', specsCount: 'Scellage garanti' },
 
   /* 5. Compléments, Rubans & Tabliers (6 modèles) */
-  { id: 'ruban_perso', cat: 'complements', title: 'Rubans Personnalisés (Satin & Coton)', badge: 'Dorure & relief', desc: 'Ruban satin double face ou sergé de coton avec marquage à chaud or ou relief.', img: '/images/opt/luxury_gift_packaging.jpg', specsCount: 'Rouleaux 50m / 100m' },
-  { id: 'papier_soie', cat: 'complements', title: 'Papier de Soie Personnalisé Imprimé', badge: 'Toucher soyeux', desc: 'Feuilles 50x70 cm avec répétition de votre motif en tons directs ou quadri.', img: '/images/opt/luxury_paper_bags.jpg', specsCount: 'Protection délicate' },
-  { id: 'stickers_rouleau', cat: 'complements', title: 'Stickers & Étiquettes Adhésives Rouleau', badge: 'Mat ou dorure', desc: 'Pour sceller vos sacs, papier de soie ou colis en une seconde au comptoir.', img: '/images/opt/luxury_gift_packaging.jpg', specsCount: 'Distribution rapide' },
-  { id: 'tabliers_perso', cat: 'complements', title: 'Tabliers Personnalisés (Aprons)', badge: 'Broderie & sérigraphie', desc: 'Tabliers à bavette ou sommeliers en toile coton lourde ou denim.', img: '/images/opt/fishbar_box.jpg', specsCount: 'Service & cuisine' },
-  { id: 'goodies_pub', cat: 'complements', title: 'Goodies & Objets Publicitaires', badge: 'Promotionnel', desc: 'Sous-bocks absorbants, carnets kraft, stylos recyclés et cabas événements.', img: '/images/opt/bakery.jpg', specsCount: 'Visibilité marque' },
-  { id: 'calage_frisure', cat: 'complements', title: 'Frisure de Calage & Inserts Mousse', badge: 'Protection', desc: 'Frisure kraft zigzag colorée et calages découpés sur mesure pour flacons.', img: '/images/opt/luxury_rigid_boxes.jpg', specsCount: 'Antichoc soigné' }
+  { id: 'ruban_perso', cat: 'complements', title: 'Rubans Personnalisés (Satin & Coton)', badge: 'Dorure & relief', desc: 'Ruban satin double face ou sergé de coton avec marquage à chaud or ou relief.', img: '/images/opt/complements_finitions.jpg?v=3', specsCount: 'Rouleaux 50m / 100m' },
+  { id: 'papier_soie', cat: 'complements', title: 'Papier de Soie Personnalisé Imprimé', badge: 'Toucher soyeux', desc: 'Feuilles 50x70 cm avec répétition de votre motif en tons directs ou quadri.', img: '/images/opt/cat_complements_papier.jpg?v=3', specsCount: 'Protection délicate' },
+  { id: 'stickers_rouleau', cat: 'complements', title: 'Stickers & Étiquettes Adhésives Rouleau', badge: 'Mat ou dorure', desc: 'Pour sceller vos sacs, papier de soie ou colis en une seconde au comptoir.', img: '/images/opt/complements_stickers.jpg?v=3', specsCount: 'Distribution rapide' },
+  { id: 'tabliers_perso', cat: 'complements', title: 'Tabliers Personnalisés (Aprons)', badge: 'Broderie & sérigraphie', desc: 'Tabliers à bavette ou sommeliers en toile coton lourde ou denim.', img: '/images/opt/fishbar_box.jpg?v=3', specsCount: 'Service & cuisine' },
+  { id: 'goodies_pub', cat: 'complements', title: 'Goodies & Objets Publicitaires', badge: 'Promotionnel', desc: 'Sous-bocks absorbants, carnets kraft, stylos recyclés et cabas événements.', img: '/images/opt/horeca_gobelets.jpg?v=3', specsCount: 'Visibilité marque' },
+  { id: 'calage_frisure', cat: 'complements', title: 'Frisure de Calage & Inserts Mousse', badge: 'Protection', desc: 'Frisure kraft zigzag colorée et calages découpés sur mesure pour flacons.', img: '/images/opt/boites_compartiments.jpg?v=3', specsCount: 'Antichoc soigné' }
 ];
 
 function renderCatalogueGrid(filterCat = 'boites') {
@@ -925,6 +926,10 @@ const validCats = ['boites', 'papier', 'reutilisable', 'expedition', 'complement
 const reqCat = urlParams.get('cat');
 renderCatalogueGrid(validCats.includes(reqCat) ? reqCat : 'boites');
 icons();
+
+/* Image copyright protection */
+document.addEventListener('contextmenu', e => { if (e.target.closest('img, video')) e.preventDefault(); });
+document.addEventListener('dragstart', e => { if (e.target.closest('img, video')) e.preventDefault(); });
 </script>
 </body>
 </html>
